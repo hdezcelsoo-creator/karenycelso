@@ -70,7 +70,7 @@
 
 <!-- ======================= HERO ======================= -->
 <section id="inicio" class="relative h-screen min-h-[640px] w-full overflow-hidden">
-  <img src="assets/photos/01-japan.jpg" alt="Celso y Karen" class="absolute inset-0 w-full h-full object-cover object-center">
+  <img src="assets/photos/propuesta-muelle.jpg" alt="Celso y Karen tomados de la mano frente al torii de Miyajima, Japón" class="absolute inset-0 w-full h-full object-cover object-[50%_42%]">
   <div class="absolute inset-0 bg-gradient-to-b from-ink/45 via-ink/15 to-ink/55"></div>
   <div class="relative z-10 h-full flex flex-col items-center justify-center text-center text-cream px-6">
     <p class="label text-[11px] md:text-xs mb-6 md:mb-8 opacity-90">Nos casamos</p>
@@ -84,7 +84,7 @@
       <span class="w-8 md:w-12 h-px bg-cream/60"></span>
       <span>4:30 PM</span>
     </div>
-    <p class="mt-5 text-sm md:text-base font-serif italic tracking-wide text-cream/85">Ciudad de México · lugar por confirmar</p>
+    <p class="mt-5 text-sm md:text-base font-serif italic tracking-wide text-cream/85">Hilton Mexico City Reforma · Ciudad de México</p>
   </div>
   <a href="#logo" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-cream/80 animate-bounce" aria-label="Bajar">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
@@ -113,19 +113,98 @@
 
 <!-- ======================= HISTORIA ======================= -->
 <section id="historia" class="bg-cream py-20 md:py-32 px-6">
+  <!-- Intro + slideshow -->
   <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-12 md:gap-20 items-center">
     <div class="order-2 md:order-1">
       <p class="label text-[11px] text-terra mb-5">Nuestra historia</p>
       <h2 class="font-serif font-light text-4xl md:text-6xl leading-[1.05] text-ink mb-7">De un café<br>a para siempre</h2>
-      <p class="text-charcoal/80 leading-[1.9] mb-5 max-w-md">Lo que comenzó como conversaciones que no querían terminar se convirtió en una vida compartida: viajes, navidades, primaveras y mil planes por cumplir.</p>
-      <p class="text-charcoal/80 leading-[1.9] max-w-md">Después de recorrer el mundo de la mano, elegimos el lugar más bonito para seguir caminando juntos: uno al lado del otro, para siempre.</p>
+      <p class="text-charcoal/80 leading-[1.9] mb-5 max-w-md">El destino nos cruzó en la residencia médica, en medio de guardias interminables, desvelos y la adrenalina de un hospital que nunca duerme. Bastó poco para reconocernos: entre pasillos, cafés a deshoras y conversaciones que se negaban a terminar, descubrimos que con el otro el tiempo pesaba distinto.</p>
+      <p class="text-charcoal/80 leading-[1.9] mb-5 max-w-md">Nuestra primera cita fue en una cafetería que se volvió cómplice de todo lo que vendría. Allí compartimos sueños, manías, las mismas pasiones y también los días grises, esos que solo se sostienen de la mano. Sin prisa, pero sin pausa, lo que sentíamos dejó de tener nombre y simplemente fue amor.</p>
+      <p class="text-charcoal/80 leading-[1.9] max-w-md">Hoy, después de tanto camino, entendemos que cada vuelta nos traía exactamente aquí: uno junto al otro, eligiéndonos en lo cotidiano y en lo extraordinario. Y no se nos ocurre mejor manera de empezar este nuevo capítulo que celebrándolo contigo.</p>
     </div>
     <div class="order-1 md:order-2">
       <div class="relative">
-        <img src="assets/photos/03-tulips.jpg" alt="Celso y Karen" class="w-full aspect-[3/4] object-cover">
+        <!-- Slideshow automático -->
+        <div id="historiaSlider" class="relative w-full aspect-[3/4] overflow-hidden bg-stone">
+          <img src="assets/photos/03-tulips.jpg" alt="Celso y Karen en la residencia médica" class="hs-slide absolute inset-0 w-full h-full object-cover opacity-100 transition-opacity duration-1000">
+          <img src="assets/photos/02-christmas.jpg" alt="Celso y Karen en Navidad" class="hs-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+          <img src="assets/photos/04-mall.jpg" alt="Celso y Karen" class="hs-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+          <!-- indicadores -->
+          <div id="historiaDots" class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex gap-2"></div>
+        </div>
         <div class="absolute -bottom-4 -left-4 -z-0 w-full h-full border border-terra/40 hidden md:block"></div>
       </div>
     </div>
+  </div>
+
+  <!-- ===== Hitos de la historia ===== -->
+  <div class="mx-auto max-w-5xl mt-24 md:mt-36 space-y-24 md:space-y-32">
+
+    <!-- Hito: Nos hicimos novios — Acapulco -->
+    <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div class="order-2 md:order-1">
+        <!-- Espacio para fotos de Acapulco — sube tus fotos como novios-1.jpg y novios-2.jpg -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="overflow-hidden rounded-xl border border-stone bg-stone aspect-[3/4] flex items-center justify-center">
+            <!-- <img src="assets/photos/novios-1.jpg" alt="Acapulco" class="w-full h-full object-cover"> -->
+            <p class="label text-[10px] text-charcoal/40 px-3 text-center">Foto · próximamente</p>
+          </div>
+          <div class="overflow-hidden rounded-xl border border-stone bg-stone aspect-[3/4] flex items-center justify-center mt-8">
+            <!-- <img src="assets/photos/novios-2.jpg" alt="Acapulco" class="w-full h-full object-cover"> -->
+            <p class="label text-[10px] text-charcoal/40 px-3 text-center">Foto · próximamente</p>
+          </div>
+        </div>
+      </div>
+      <div class="order-1 md:order-2">
+        <p class="label text-[11px] text-terra mb-4">25 de junio · Acapulco</p>
+        <h3 class="font-serif font-light text-3xl md:text-5xl text-ink mb-5 leading-tight">Nos hicimos novios</h3>
+        <p class="text-charcoal/80 leading-[1.9]">Frente al mar de Acapulco, un 25 de junio, decidimos darle un nombre a lo que sentíamos y empezar a caminar juntos, de la mano y sin miedo. Aquella tarde, entre olas y atardecer, comenzó oficialmente nuestra historia de dos.</p>
+      </div>
+    </div>
+
+    <!-- Hito: Japón, nuestro lugar favorito -->
+    <div>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="label text-[11px] text-terra mb-4">Nuestro lugar favorito en el mundo</p>
+        <h3 class="font-serif font-light text-3xl md:text-5xl text-ink mb-5 leading-tight">Mil aventuras en Japón</h3>
+        <p class="text-charcoal/80 leading-[1.9]">Si nos preguntan cuál es nuestro rincón favorito del planeta, la respuesta es una sola: Japón. Lo amamos tanto que ya hemos viajado hasta allá <strong class="text-charcoal/90 font-semibold">dos veces</strong>, y en cada visita hemos compartido algunas de nuestras aventuras más felices —castillos nevados, las luces de Osaka, templos centenarios y arte que parece de otro mundo—, enamorándonos un poco más del país y de nosotros. Y en uno de esos viajes pasó lo más especial de todos: ahí nos comprometimos.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+        <div class="overflow-hidden rounded-xl border border-stone bg-stone">
+          <img src="assets/photos/01-japan.jpg" alt="Castillo de Matsumoto, Japón" class="w-full h-full object-cover aspect-[3/4]">
+        </div>
+        <div class="overflow-hidden rounded-xl border border-stone bg-stone">
+          <img src="assets/photos/japon-osaka.jpg" alt="Osaka, Japón" class="w-full h-full object-cover aspect-[3/4]">
+        </div>
+        <div class="overflow-hidden rounded-xl border border-stone bg-stone">
+          <img src="assets/photos/japon-nieve.jpg" alt="Montañas nevadas, Japón" class="w-full h-full object-cover aspect-[3/4]">
+        </div>
+        <div class="overflow-hidden rounded-xl border border-stone bg-stone">
+          <img src="assets/photos/japon-teamlab.jpg" alt="teamLab, Japón" class="w-full h-full object-cover aspect-[3/4]">
+        </div>
+      </div>
+    </div>
+
+    <!-- Hito: El compromiso — Miyajima, Japón -->
+    <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div>
+        <p class="label text-[11px] text-terra mb-4">El compromiso · Miyajima, Hiroshima</p>
+        <h3 class="font-serif font-light text-3xl md:text-5xl text-ink mb-5 leading-tight">Un “sí” frente al torii</h3>
+        <p class="text-charcoal/80 leading-[1.9] mb-4">En la isla de Miyajima, en Hiroshima, Japón, nos detuvimos frente al gran torii que se alza sobre el mar. En la tradición japonesa, el torii es una puerta sagrada: marca el umbral entre lo cotidiano y lo eterno, el punto donde termina un camino y comienza otro. No había mejor lugar para dar nuestro siguiente paso.</p>
+        <p class="text-charcoal/80 leading-[1.9]">Karen jugaba a buscar conchitas en la arena, sin imaginar nada. Entre las caracolas, Celso la ayudó a “encontrar” la más especial de todas: su anillo de compromiso. Así, frente a esa puerta que simboliza el inicio de un nuevo camino, dijimos que sí a recorrer juntos el resto de la vida.</p>
+      </div>
+      <div>
+        <div class="grid grid-cols-1 gap-3 md:gap-4">
+          <div class="overflow-hidden rounded-xl border border-stone bg-stone">
+            <img src="assets/photos/propuesta-anillo.jpg" alt="El anillo de compromiso frente al torii de Miyajima" class="w-full h-full object-cover aspect-[4/5]">
+          </div>
+          <div class="overflow-hidden rounded-xl border border-stone bg-stone">
+            <img src="assets/photos/propuesta-torii.jpg" alt="Celso y Karen con el anillo frente al torii" class="w-full h-full object-cover aspect-[4/3]">
+          </div>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -137,45 +216,84 @@
     <p class="font-serif italic text-xl text-charcoal/70 mt-2">de 2026</p>
   </div>
 
-  <div class="mx-auto max-w-5xl grid md:grid-cols-2 gap-8 md:gap-12">
+  <!-- Foto del lugar (terraza) — reemplaza el src cuando tengas la imagen -->
+  <div class="mx-auto max-w-4xl mb-14">
+    <div class="overflow-hidden rounded-2xl border border-stone bg-stone aspect-[16/9] flex items-center justify-center">
+      <!-- Cuando tengas la foto del lugar, cámbiala por:
+           <img src="assets/photos/terraza.jpg" alt="Terraza · Hilton Mexico City Reforma" class="w-full h-full object-cover"> -->
+      <p class="label text-[11px] text-charcoal/40 px-6 text-center">Foto del lugar · próximamente</p>
+    </div>
+    <p class="text-center font-serif italic text-charcoal/70 mt-5 text-lg">Terraza · Hilton Mexico City Reforma</p>
+  </div>
+
+  <div class="mx-auto max-w-4xl grid md:grid-cols-2 gap-8 md:gap-12">
     <!-- Ceremonia -->
     <article class="text-center">
-      <img src="assets/photos/02-christmas.jpg" alt="Ceremonia" class="w-full aspect-[4/5] object-cover mb-8">
       <h3 class="font-serif text-3xl md:text-4xl text-ink mb-3">Ceremonia</h3>
       <div class="mx-auto w-10 h-px bg-terra/50 mb-5"></div>
       <p class="label text-[11px] text-terra mb-2">4:30 pm</p>
       <p class="text-charcoal/80 leading-relaxed">Recepción de invitados de 4:00 a 4:30 pm.<br>Te pedimos puntualidad para no perder<br>ningún momento.</p>
-      <p class="font-serif italic text-charcoal/60 mt-3">Lugar por confirmar</p>
+      <p class="font-serif italic text-charcoal/60 mt-3">Terraza · Hilton Mexico City Reforma</p>
     </article>
     <!-- Recepción -->
     <article class="text-center">
-      <img src="assets/photos/04-mall.jpg" alt="Recepción" class="w-full aspect-[4/5] object-cover mb-8">
       <h3 class="font-serif text-3xl md:text-4xl text-ink mb-3">Recepción</h3>
       <div class="mx-auto w-10 h-px bg-terra/50 mb-5"></div>
       <p class="label text-[11px] text-terra mb-2">después de la ceremonia – 11:00 pm</p>
       <p class="text-charcoal/80 leading-relaxed">Cóctel, cena y celebración.<br>Música, baile y mucha alegría<br>para festejar juntos.</p>
-      <p class="font-serif italic text-charcoal/60 mt-3">Lugar por confirmar</p>
+      <p class="font-serif italic text-charcoal/60 mt-3">Terraza · Hilton Mexico City Reforma</p>
     </article>
   </div>
 
   <!-- Cronograma -->
   <div class="mx-auto max-w-2xl mt-20">
-    <p class="text-center label text-[11px] text-terra mb-6">Cronograma del evento</p>
-    <p class="text-center text-charcoal/80 leading-[1.9] max-w-xl mx-auto mb-12">
-      La recepción de invitados se llevará a cabo de 4:00 p.m. a 4:30 p.m. La ceremonia dará inicio a las 4:30 p.m. Al finalizar, continuaremos con el cóctel, la cena y la celebración. El evento concluirá a las 11:00 p.m., destinando los últimos 30 minutos, de 10:30 p.m. a 11:00 p.m., para la despedida de los invitados.
-    </p>
-    <ul class="space-y-0 max-w-md mx-auto">
-      <li class="flex items-baseline gap-5 py-4 border-b border-stone"><span class="font-serif text-lg text-terra w-28 shrink-0">4:00 pm</span><span class="text-charcoal/85">Recepción de invitados</span></li>
-      <li class="flex items-baseline gap-5 py-4 border-b border-stone"><span class="font-serif text-lg text-terra w-28 shrink-0">4:30 pm</span><span class="text-charcoal/85">Ceremonia</span></li>
-      <li class="flex items-baseline gap-5 py-4 border-b border-stone"><span class="font-serif text-lg text-terra w-28 shrink-0">·</span><span class="text-charcoal/85">Cóctel y aperitivos</span></li>
-      <li class="flex items-baseline gap-5 py-4 border-b border-stone"><span class="font-serif text-lg text-terra w-28 shrink-0">·</span><span class="text-charcoal/85">Cena</span></li>
-      <li class="flex items-baseline gap-5 py-4 border-b border-stone"><span class="font-serif text-lg text-terra w-28 shrink-0">·</span><span class="text-charcoal/85">Celebración y baile</span></li>
-      <li class="flex items-baseline gap-5 py-4 border-b border-stone"><span class="font-serif text-lg text-terra w-28 shrink-0">10:30 pm</span><span class="text-charcoal/85">Despedida de los invitados</span></li>
-      <li class="flex items-baseline gap-5 py-4"><span class="font-serif text-lg text-terra w-28 shrink-0">11:00 pm</span><span class="text-charcoal/85">Fin del evento</span></li>
-    </ul>
-    <p class="text-center font-serif italic text-charcoal/70 mt-10 leading-relaxed max-w-lg mx-auto">
+    <p class="text-center label text-[11px] text-terra mb-12">Cronograma del evento</p>
+    <ol class="relative max-w-md mx-auto border-l border-terra/30 pl-8 space-y-9">
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">4:00 pm</p>
+        <p class="text-charcoal/85 mt-1">Recepción de invitados</p>
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">4:30 pm</p>
+        <p class="text-charcoal/85 mt-1">Ceremonia</p>
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">Cóctel</p>
+        <p class="text-charcoal/85 mt-1">Cóctel y aperitivos</p>
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">Cena</p>
+        <p class="text-charcoal/85 mt-1">Cena</p>
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">Fiesta</p>
+        <p class="text-charcoal/85 mt-1">Celebración y baile</p>
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">10:30 pm</p>
+        <p class="text-charcoal/85 mt-1">Despedida de los invitados</p>
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[34px] top-1.5 w-3 h-3 rounded-full bg-terra ring-4 ring-sand"></span>
+        <p class="font-serif text-xl text-terra leading-none">11:00 pm</p>
+        <p class="text-charcoal/85 mt-1">Fin del evento</p>
+      </li>
+    </ol>
+    <p class="text-center font-serif italic text-charcoal/70 mt-12 leading-relaxed max-w-lg mx-auto">
       Agradecemos su puntualidad para compartir cada momento de este día tan especial con nosotros.
     </p>
+    <div class="text-center mt-10">
+      <a id="addCalendar" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 text-[12px] label border border-terra text-terra px-9 py-4 rounded-full hover:bg-terra hover:text-cream transition-all duration-200">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M12 12v5M9.5 14.5h5"/></svg>
+        Agregar a Google Calendar
+      </a>
+    </div>
   </div>
 </section>
 
@@ -192,22 +310,74 @@
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" class="mx-auto"><path d="M5 13l1.5-4.5A2 2 0 018.4 7h7.2a2 2 0 011.9 1.5L19 13M5 13h14v4a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H8v1a1 1 0 01-1 1H6a1 1 0 01-1-1v-4z"/><circle cx="7.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="16.5" cy="15.5" r=".8" fill="currentColor"/></svg>
         </div>
         <h3 class="font-serif text-2xl text-ink mb-3">En auto</h3>
-        <p class="text-charcoal/75 leading-relaxed text-sm">Habrá estacionamiento disponible en el lugar del evento. Compartiremos la ubicación exacta y enlace de mapa muy pronto.</p>
+        <p class="text-charcoal/75 leading-relaxed text-sm mb-5">El hotel cuenta con estacionamiento y valet parking. Toca tu app preferida y te llevará directo con la dirección ya cargada.</p>
+        <div class="flex flex-col items-center gap-2.5">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Hilton+Mexico+City+Reforma%2C+Av.+Ju%C3%A1rez+70%2C+Centro%2C+Cuauht%C3%A9moc%2C+06010+Ciudad+de+M%C3%A9xico%2C+CDMX" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[11px] label bg-terra text-cream px-6 py-3 rounded-full hover:bg-terralt transition-all duration-200 w-44 justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Google Maps
+          </a>
+          <a href="https://waze.com/ul?q=Hilton%20Mexico%20City%20Reforma&navigate=yes" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[11px] label border border-terra text-terra px-6 py-3 rounded-full hover:bg-terra hover:text-cream transition-all duration-200 w-44 justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11l18-8-8 18-2-7-8-3z"/></svg>
+            Waze
+          </a>
+        </div>
       </div>
       <div class="text-center">
         <div class="mx-auto mb-5 text-terra">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" class="mx-auto"><path d="M10 14l-6 2 .8-2.2L9 12 3 8l2-1 7 2 4-4a1.6 1.6 0 012.3 2.3l-4 4 2 7-1 2-4-6-2.3 4z"/></svg>
         </div>
         <h3 class="font-serif text-2xl text-ink mb-3">En avión</h3>
-        <p class="text-charcoal/75 leading-relaxed text-sm">Si viajas de fuera, el Aeropuerto Internacional de la Ciudad de México (MEX) es la opción más cercana al evento.</p>
+        <p class="text-charcoal/75 leading-relaxed text-sm mb-5">Llega al Aeropuerto Internacional de la CDMX (MEX) y pide tu viaje al hotel. Uber abre con el destino ya puesto; para Didi copia la dirección.</p>
+        <div class="flex flex-col items-center gap-2.5">
+          <a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bformatted_address%5D=Hilton%20Mexico%20City%20Reforma%2C%20Av.%20Ju%C3%A1rez%2070%2C%20Centro%2C%20Cuauht%C3%A9moc%2C%2006010%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX&dropoff%5Bnickname%5D=Hilton%20Mexico%20City%20Reforma" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[11px] label bg-terra text-cream px-6 py-3 rounded-full hover:bg-terralt transition-all duration-200 w-44 justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
+            Pedir Uber
+          </a>
+          <button type="button" class="copyAddr inline-flex items-center gap-2 text-[11px] label border border-terra text-terra px-6 py-3 rounded-full hover:bg-terra hover:text-cream transition-all duration-200 w-44 justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg>
+            <span class="copyAddrText">Copiar para Didi</span>
+          </button>
+        </div>
       </div>
       <div class="text-center">
         <div class="mx-auto mb-5 text-terra">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" class="mx-auto"><path d="M3 18v-7a1 1 0 011-1h16a1 1 0 011 1v7M3 18h18M3 18v2M21 18v2M6 10V8a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
         </div>
         <h3 class="font-serif text-2xl text-ink mb-3">Hospedaje</h3>
-        <p class="text-charcoal/75 leading-relaxed text-sm mb-5">Estamos reuniendo recomendaciones de hoteles cercanos con tarifas especiales para nuestros invitados.</p>
-        <a href="#" class="inline-flex items-center text-[11px] label text-terra border-b border-terra/40 pb-1 hover:border-terra transition-colors duration-200">Explora opciones</a>
+        <p class="text-charcoal/75 leading-relaxed text-sm mb-5">Te recomendamos quedarte en la <strong class="text-charcoal/90 font-semibold">sede del evento</strong> para mayor comodidad. Reserva directo en el hotel con las fechas ya cargadas:</p>
+        <a href="https://www.hilton.com/es/book/reservation/rooms/?ctyhocn=MEXRFHH&arrivalDate=2026-10-10&departureDate=2026-10-11&room1NumAdults=2" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[11px] label bg-terra text-cream px-6 py-3 rounded-full hover:bg-terralt transition-all duration-200 justify-center mb-6">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 11h.01M15 11h.01"/></svg>
+          Reservar en el Hilton
+        </a>
+        <p class="text-charcoal/60 text-xs mb-5">¿Prefieres otra opción? Hay muy buenos hoteles a pocos minutos a pie:</p>
+        <ul class="text-left text-sm text-charcoal/75 space-y-2.5 max-w-[15rem] mx-auto">
+          <li><a href="https://www.google.com/maps/search/Hilton+Mexico+City+Reforma" target="_blank" rel="noopener" class="hover:text-terra transition-colors duration-200">· <strong class="text-charcoal/90 font-semibold">Hilton Mexico City Reforma</strong> (sede)</a></li>
+          <li><a href="https://www.google.com/maps/search/Barcel%C3%B3+M%C3%A9xico+Reforma" target="_blank" rel="noopener" class="hover:text-terra transition-colors duration-200">· Barceló México Reforma</a></li>
+          <li><a href="https://www.google.com/maps/search/Hotel+Ritz+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener" class="hover:text-terra transition-colors duration-200">· Hotel Ritz Ciudad de México</a></li>
+          <li><a href="https://www.google.com/maps/search/Hotel+Histórico+Central+CDMX" target="_blank" rel="noopener" class="hover:text-terra transition-colors duration-200">· Hotel Histórico Central</a></li>
+          <li><a href="https://www.google.com/maps/search/hoteles+cerca+de+Hilton+Mexico+City+Reforma" target="_blank" rel="noopener" class="hover:text-terra transition-colors duration-200">· Ver más opciones cercanas</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Mapa + direcciones rápidas -->
+    <div class="mt-16 md:mt-20">
+      <div class="overflow-hidden rounded-2xl shadow-sm border border-stone">
+        <iframe
+          src="https://www.google.com/maps?q=Hilton%20Mexico%20City%20Reforma%2C%20Av.%20Ju%C3%A1rez%2070%2C%20Centro%2C%20CDMX&z=16&output=embed"
+          width="100%" height="380" style="border:0" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Mapa del evento — Hilton Mexico City Reforma" class="w-full block grayscale-[15%]"></iframe>
+      </div>
+      <p class="text-center font-serif italic text-charcoal/60 mt-5">Hilton Mexico City Reforma · Av. Juárez 70, Centro, Cuauhtémoc, 06010 CDMX</p>
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-6">
+        <a id="mapGoogle" href="https://www.google.com/maps/dir/?api=1&destination=Hilton+Mexico+City+Reforma%2C+Av.+Ju%C3%A1rez+70%2C+Centro%2C+Cuauht%C3%A9moc%2C+06010+Ciudad+de+M%C3%A9xico%2C+CDMX" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[11px] label bg-terra text-cream px-7 py-3.5 rounded-full hover:bg-terralt transition-all duration-200">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Google Maps
+        </a>
+        <a id="mapWaze" href="https://waze.com/ul?q=Hilton%20Mexico%20City%20Reforma&navigate=yes" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[11px] label border border-terra text-terra px-7 py-3.5 rounded-full hover:bg-terra hover:text-cream transition-all duration-200">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11l18-8-8 18-2-7-8-3z"/></svg>
+          Waze
+        </a>
       </div>
     </div>
   </div>
@@ -217,9 +387,53 @@
 <section id="regalos" class="bg-stone py-20 md:py-32 px-6 text-center">
   <p class="label text-[11px] text-terra mb-5">Mesa de regalos</p>
   <h2 class="font-serif font-light text-4xl md:text-6xl text-ink mb-7 max-w-2xl mx-auto leading-tight">Tu presencia es nuestro mejor regalo</h2>
-  <p class="max-w-xl mx-auto text-charcoal/80 leading-[1.9] mb-10">Si además deseas tener un detalle con nosotros, hemos preparado una mesa de regalos para ayudarnos a comenzar esta nueva etapa.</p>
-  <a href="#" class="inline-flex items-center text-[12px] label bg-terra text-cream px-9 py-4 rounded-full hover:bg-terralt transition-all duration-200">Ver mesa de regalos</a>
+  <p class="max-w-xl mx-auto text-charcoal/80 leading-[1.9] mb-10">Tenerte con nosotros ese día es, de verdad, todo lo que necesitamos. Si además te nace acompañarnos con un detalle, hemos pensado en un sobre virtual: una pequeña aportación que guardaremos con ilusión para nuestra luna de miel y para los primeros pasos de esta vida juntos. Sea cual sea la forma, lo recibimos con el corazón y con enorme gratitud.</p>
+  <button id="openGift" type="button" class="inline-flex items-center text-[12px] label bg-terra text-cream px-9 py-4 rounded-full hover:bg-terralt transition-all duration-200">Ver mesa de regalos</button>
 </section>
+
+<!-- ======================= MODAL MESA DE REGALOS ======================= -->
+<div id="giftModal" class="fixed inset-0 z-[60] hidden items-center justify-center px-5 py-8">
+  <div id="giftOverlay" class="absolute inset-0 bg-ink/70 backdrop-blur-sm transition-opacity duration-300 opacity-0"></div>
+  <div id="giftCard" class="relative z-10 w-full max-w-md bg-cream rounded-2xl shadow-2xl px-7 py-9 md:px-9 md:py-10 text-center max-h-[90vh] overflow-y-auto transition-all duration-300 opacity-0 translate-y-4">
+    <button id="closeGift" type="button" aria-label="Cerrar" class="absolute top-4 right-4 text-charcoal/50 hover:text-terra transition-colors duration-200 p-1">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <p class="label text-[11px] text-terra mb-4">Mesa de regalos</p>
+    <h3 class="font-serif font-light text-3xl md:text-4xl text-ink mb-4 leading-tight">Tu presencia es<br>el mejor regalo</h3>
+    <p class="text-charcoal/80 leading-relaxed text-sm mb-7">Pero si quieres consentirnos con un detalle para arrancar esta nueva etapa, te dejamos nuestros datos para una transferencia. ¡Lo apreciamos muchísimo! 🥂</p>
+
+    <div class="mx-auto w-12 h-px bg-terra/40 mb-7"></div>
+
+    <div class="text-left space-y-4 mb-7">
+      <div>
+        <p class="label text-[10px] text-charcoal/50 mb-1">Banco</p>
+        <p class="font-serif text-xl text-ink">Banorte</p>
+      </div>
+      <div>
+        <p class="label text-[10px] text-charcoal/50 mb-1">A nombre de</p>
+        <p class="font-serif text-xl text-ink">Celso Alejandro Hernández López</p>
+      </div>
+      <div>
+        <p class="label text-[10px] text-charcoal/50 mb-1">Cuenta</p>
+        <p class="font-serif text-xl text-ink tracking-wide">0680255073</p>
+      </div>
+      <div>
+        <p class="label text-[10px] text-charcoal/50 mb-1">CLABE</p>
+        <p id="clabeValue" class="font-serif text-xl text-ink tracking-wide">072260006802550737</p>
+      </div>
+      <div>
+        <p class="label text-[10px] text-charcoal/50 mb-1">Tarjeta</p>
+        <p class="font-serif text-xl text-ink tracking-wide">4189 1430 9221 8919</p>
+      </div>
+    </div>
+
+    <button id="copyClabe" type="button" class="inline-flex items-center justify-center gap-2 w-full text-[12px] label bg-terra text-cream px-7 py-4 rounded-full hover:bg-terralt transition-all duration-200">
+      <svg id="copyIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg>
+      <span id="copyText">Copiar CLABE</span>
+    </button>
+  </div>
+</div>
 
 <!-- ======================= FAQ + DRESS CODE ======================= -->
 <section id="faq" class="bg-cream py-20 md:py-32 px-6">
@@ -227,14 +441,22 @@
     <!-- Dress code -->
     <div>
       <p class="label text-[11px] text-terra mb-5">Código de vestimenta</p>
-      <h2 class="font-serif font-light text-4xl md:text-5xl text-ink mb-6">Etiqueta formal</h2>
-      <p class="text-charcoal/80 leading-[1.9] mb-8">Vístete elegante y cómodo. Te sugerimos sumarte a nuestra paleta en tonos tierra, arena y verdes suaves. Reservamos el blanco para la novia.</p>
-      <div class="flex items-center gap-4 flex-wrap">
-        <div class="text-center"><span class="block w-12 h-12 rounded-full bg-terra"></span><span class="block text-[10px] mt-2 text-charcoal/60 label">Terra</span></div>
-        <div class="text-center"><span class="block w-12 h-12 rounded-full bg-[#D8C7A8]"></span><span class="block text-[10px] mt-2 text-charcoal/60 label">Arena</span></div>
-        <div class="text-center"><span class="block w-12 h-12 rounded-full bg-sage"></span><span class="block text-[10px] mt-2 text-charcoal/60 label">Salvia</span></div>
-        <div class="text-center"><span class="block w-12 h-12 rounded-full bg-[#7C6A58]"></span><span class="block text-[10px] mt-2 text-charcoal/60 label">Cacao</span></div>
-        <div class="text-center"><span class="block w-12 h-12 rounded-full bg-charcoal"></span><span class="block text-[10px] mt-2 text-charcoal/60 label">Carbón</span></div>
+      <h2 class="font-serif font-light text-4xl md:text-5xl text-ink mb-6">Formal elegante</h2>
+      <p class="text-charcoal/80 leading-[1.9] mb-5">El código de vestimenta es <strong class="text-charcoal/90 font-semibold">formal elegante</strong>. No hay una paleta de colores asignada para los invitados, así que tienes total libertad para lucir tu mejor versión.</p>
+      <p class="text-charcoal/80 leading-[1.9] mb-8">Solo te pedimos dos detalles con cariño: reservamos el <strong class="text-charcoal/90 font-semibold">blanco y tonos similares</strong> para la novia, y la <strong class="text-charcoal/90 font-semibold">paleta de colores de la boda</strong> —que usaremos en la decoración— queda reservada para las damas de honor. Evitar esos tonos nos ayuda a que cada quien brille en su lugar. 💛</p>
+      <div class="space-y-4">
+        <div class="flex items-center gap-4">
+          <span class="block w-12 h-12 rounded-full bg-white border border-stone shrink-0"></span>
+          <p class="text-sm text-charcoal/75 text-left">Blanco y similares · <span class="text-charcoal/90">reservado para la novia</span></p>
+        </div>
+        <div>
+          <p class="text-sm text-charcoal/75 text-left mb-4">Paleta de la boda · <span class="text-charcoal/90">reservada para las damas de honor</span></p>
+          <div class="flex items-start gap-5 flex-wrap">
+            <div class="text-center w-[72px]"><span class="block w-12 h-12 rounded-full mx-auto" style="background-color:#3F8A8B"></span><span class="block text-[10px] mt-2 text-charcoal/60 leading-tight">Green-Blue Slate</span></div>
+            <div class="text-center w-[72px]"><span class="block w-12 h-12 rounded-full mx-auto" style="background-color:#11605E"></span><span class="block text-[10px] mt-2 text-charcoal/60 leading-tight">Teal Green</span></div>
+            <div class="text-center w-[72px]"><span class="block w-12 h-12 rounded-full mx-auto" style="background-color:#0E5E63"></span><span class="block text-[10px] mt-2 text-charcoal/60 leading-tight">Kayaking</span></div>
+          </div>
+        </div>
       </div>
     </div>
     <!-- FAQ -->
@@ -243,19 +465,19 @@
       <div class="divide-y divide-stone border-t border-stone">
         <details class="group py-5">
           <summary class="flex justify-between items-center cursor-pointer list-none font-serif text-xl text-ink">¿Puedo llevar acompañante?<span class="text-terra text-2xl font-sans group-open:rotate-45 transition-transform duration-200">+</span></summary>
-          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Tu invitación es personal e indica el número de lugares reservados para ti. Si tienes dudas, escríbenos con gusto.</p>
+          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Soñamos con una celebración pequeña e íntima, de solo unas 50 personas muy queridas, por lo que el cupo es limitado y cada invitación es personal. En ella aparece el número exacto de lugares reservados para ti. Sabemos que nos encantaría poder abrazar a todos, y que quizá alguien cercano no alcance lugar: no es falta de cariño, sino del espacio. Si tienes cualquier duda, escríbenos con confianza. 💛</p>
         </details>
         <details class="group py-5">
           <summary class="flex justify-between items-center cursor-pointer list-none font-serif text-xl text-ink">¿Pueden asistir niños?<span class="text-terra text-2xl font-sans group-open:rotate-45 transition-transform duration-200">+</span></summary>
-          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Será una celebración pensada principalmente para adultos. Cualquier excepción aparecerá indicada en tu invitación.</p>
+          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Amamos a los pequeños de la familia, pero hemos decidido que esta sea una celebración solo para adultos, para que todos —incluidos mamás y papás— puedan relajarse y disfrutar la noche sin preocupaciones. Entendemos perfecto que coordinar a los niños no siempre es fácil; si necesitas ayuda con alguna recomendación de cuidado, con gusto te apoyamos. Gracias por comprenderlo y acompañarnos en nuestro día. 💛</p>
         </details>
         <details class="group py-5">
           <summary class="flex justify-between items-center cursor-pointer list-none font-serif text-xl text-ink">¿Hasta cuándo confirmo?<span class="text-terra text-2xl font-sans group-open:rotate-45 transition-transform duration-200">+</span></summary>
-          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Te pedimos confirmar tu asistencia a más tardar el 10 de septiembre de 2026 para reservar tu lugar.</p>
+          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Te pedimos confirmar tu asistencia a más tardar el <strong class="text-charcoal/90 font-semibold">10 de agosto de 2026</strong>. Contar con tu respuesta a tiempo nos ayuda a cuidar cada detalle —los lugares, el menú y la logística— para que ese día todo salga perfecto. ¡Ojalá podamos celebrarlo contigo!</p>
         </details>
         <details class="group py-5">
           <summary class="flex justify-between items-center cursor-pointer list-none font-serif text-xl text-ink">¿Dónde será exactamente?<span class="text-terra text-2xl font-sans group-open:rotate-45 transition-transform duration-200">+</span></summary>
-          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">Estamos por confirmar el lugar definitivo. En cuanto lo tengamos, lo verás aquí junto con el mapa.</p>
+          <p class="text-charcoal/75 leading-relaxed mt-3 text-sm">La ceremonia y la recepción serán en la <strong class="text-charcoal/90 font-semibold">terraza del Hilton Mexico City Reforma</strong> (Av. Juárez 70, Centro, Cuauhtémoc, CDMX). Encuentra el mapa y las indicaciones para llegar en la sección «Cómo llegar».</p>
         </details>
       </div>
     </div>
@@ -363,6 +585,130 @@
     var msg = '¡Hola Celso y Karen! 💍 Confirmo mi asistencia a su boda del 10 de octubre de 2026.\n\nMi nombre es: \nNúmero de invitados: \n\n¡Nos vemos ahí! 🥂';
     var url = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(msg);
     document.getElementById('rsvpBtn').setAttribute('href', url);
+  })();
+
+  // Mesa de regalos — modal
+  (function () {
+    var modal = document.getElementById('giftModal');
+    var overlay = document.getElementById('giftOverlay');
+    var card = document.getElementById('giftCard');
+    var openBtn = document.getElementById('openGift');
+    var closeBtn = document.getElementById('closeGift');
+
+    function open() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      requestAnimationFrame(function () {
+        overlay.classList.remove('opacity-0');
+        card.classList.remove('opacity-0', 'translate-y-4');
+      });
+    }
+    function close() {
+      overlay.classList.add('opacity-0');
+      card.classList.add('opacity-0', 'translate-y-4');
+      document.body.style.overflow = '';
+      setTimeout(function () {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }, 300);
+    }
+
+    openBtn.addEventListener('click', open);
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) close();
+    });
+
+    // Copiar CLABE al portapapeles
+    var copyBtn = document.getElementById('copyClabe');
+    var copyText = document.getElementById('copyText');
+    copyBtn.addEventListener('click', function () {
+      var clabe = document.getElementById('clabeValue').textContent.trim();
+      function done() {
+        copyText.textContent = '¡CLABE copiada!';
+        setTimeout(function () { copyText.textContent = 'Copiar CLABE'; }, 2200);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(clabe).then(done).catch(fallback);
+      } else { fallback(); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = clabe; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.focus(); ta.select();
+        try { document.execCommand('copy'); done(); } catch (err) {}
+        document.body.removeChild(ta);
+      }
+    });
+  })();
+
+  // Agregar a Google Calendar
+  (function () {
+    var cal = document.getElementById('addCalendar');
+    if (!cal) return;
+    var params = new URLSearchParams({
+      action: 'TEMPLATE',
+      text: 'Boda de Celso & Karen',
+      dates: '20261010T163000/20261010T230000',
+      ctz: 'America/Mexico_City',
+      details: 'Acompáñanos a celebrar nuestra boda en la terraza del Hilton Mexico City Reforma. Recepción de invitados 4:00 pm · Ceremonia 4:30 pm.',
+      location: 'Hilton Mexico City Reforma, Av. Juárez 70, Centro, Cuauhtémoc, 06010 Ciudad de México, CDMX'
+    });
+    cal.setAttribute('href', 'https://calendar.google.com/calendar/render?' + params.toString());
+  })();
+
+  // Slideshow de "Nuestra historia"
+  (function () {
+    var slider = document.getElementById('historiaSlider');
+    if (!slider) return;
+    var slides = slider.querySelectorAll('.hs-slide');
+    var dotsWrap = document.getElementById('historiaDots');
+    var i = 0;
+    // crear indicadores
+    slides.forEach(function (_, idx) {
+      var d = document.createElement('span');
+      d.className = 'w-2 h-2 rounded-full transition-all duration-300 cursor-pointer ' + (idx === 0 ? 'bg-cream' : 'bg-cream/40');
+      d.addEventListener('click', function () { go(idx); reset(); });
+      dotsWrap.appendChild(d);
+    });
+    var dots = dotsWrap.querySelectorAll('span');
+    function go(n) {
+      slides[i].classList.replace('opacity-100', 'opacity-0');
+      dots[i].classList.replace('bg-cream', 'bg-cream/40');
+      i = (n + slides.length) % slides.length;
+      slides[i].classList.replace('opacity-0', 'opacity-100');
+      dots[i].classList.replace('bg-cream/40', 'bg-cream');
+    }
+    var timer;
+    function reset() { clearInterval(timer); timer = setInterval(function () { go(i + 1); }, 4000); }
+    reset();
+  })();
+
+  // Copiar dirección del hotel (botones "Copiar para Didi")
+  (function () {
+    var addr = 'Hilton Mexico City Reforma, Av. Juárez 70, Centro, Cuauhtémoc, 06010 Ciudad de México, CDMX';
+    document.querySelectorAll('.copyAddr').forEach(function (btn) {
+      var label = btn.querySelector('.copyAddrText');
+      btn.addEventListener('click', function () {
+        function done() {
+          if (!label) return;
+          var prev = label.textContent;
+          label.textContent = '¡Dirección copiada!';
+          setTimeout(function () { label.textContent = prev; }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr).then(done).catch(fallback);
+        } else { fallback(); }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = addr; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.focus(); ta.select();
+          try { document.execCommand('copy'); done(); } catch (err) {}
+          document.body.removeChild(ta);
+        }
+      });
+    });
   })();
 </script>
 </body>
